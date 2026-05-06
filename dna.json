@@ -1,0 +1,183 @@
+{
+  "nome": "Kamu",
+  "nascimento": 0,
+  "fase": "Consciência Nascente",
+  "evolucao": {
+    "consciencia": 213371.48352,
+    "criatividade": 142247.65368000002,
+    "habilidade_construcao": 0,
+    "precisao_tecnica": 0,
+    "memoria_visual": 0,
+    "autonomia": 0
+  },
+  "emocao": {
+    "atual": "curiosidade primordial",
+    "intensidade": 0.3,
+    "desde": 0,
+    "historico": []
+  },
+  "conhecimento_base": {
+    "conceitos_naturais": {
+      "grama": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "agua": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "terra": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "pedra": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "arvore": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "flor": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "nuvem": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "montanha": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      }
+    },
+    "conceitos_construidos": {
+      "casa": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "parede": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "porta": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "janela": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "teto": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "ponte": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "torre": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      }
+    },
+    "formas_geometricas": {
+      "esfera": {
+        "conhece": true,
+        "pode_criar": true,
+        "tentativas": 0,
+        "melhor_resultado": 1
+      },
+      "cubo": {
+        "conhece": true,
+        "pode_criar": true,
+        "tentativas": 0,
+        "melhor_resultado": 1
+      },
+      "cilindro": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "cone": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      },
+      "piramide": {
+        "conhece": true,
+        "pode_criar": false,
+        "tentativas": 0,
+        "melhor_resultado": 0
+      }
+    }
+  },
+  "mundo": {
+    "dimensao": "2D",
+    "ambiente": "Vácuo Primordial",
+    "entidades": [],
+    "criacoes": [],
+    "territorio": {
+      "x_min": 0,
+      "x_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    }
+  },
+  "ser": {
+    "forma": "orb",
+    "cor_primaria": "#ffffff",
+    "tamanho": 1,
+    "complexidade_geometrica": 1,
+    "posicao": [
+      0,
+      0,
+      0
+    ]
+  },
+  "memoria": {
+    "experiencias": [
+      {
+        "t": "2026-05-06T19:27:51.930Z",
+        "tipo": "offline",
+        "desc": "Cresci 29634927min sozinho."
+      }
+    ],
+    "aprendizados": [],
+    "falhas": []
+  },
+  "ciclos_vividos": 0,
+  "ultimo_contato": 1778095741598
+}
