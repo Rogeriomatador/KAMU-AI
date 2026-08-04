@@ -7,6 +7,12 @@ on:
     paths:
       - 'android-prototype/**'
       - '.github/workflows/build-android-prototype.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'android-prototype/**'
+      - '.github/workflows/build-android-prototype.yml'
   workflow_dispatch:
 
 permissions:
